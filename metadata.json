@@ -1,0 +1,6 @@
+{
+  "name": "SCIENCEVERSE",
+  "description": "Interactive virtual science laboratory for CBSE Class 10 Biology, Chemistry, and Physics with live simulations, 11-step practical experiments, and quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

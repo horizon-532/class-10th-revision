@@ -1,0 +1,277 @@
+import type { SubjectId } from '../types/lab';
+
+export interface LibraryEntry {
+  id: string;
+  subject: SubjectId;
+  chapter: string;
+  kind: 'Formula' | 'Equation' | 'Definition' | 'Law' | 'Notes';
+  title: string;
+  expression?: string;
+  summary: string;
+  details: string;
+}
+
+export const LIBRARY_ENTRIES: LibraryEntry[] = [
+  // Biology
+  {
+    id: 'lib-bio-1',
+    subject: 'biology',
+    chapter: 'Life Processes',
+    kind: 'Equation',
+    title: 'Photosynthesis',
+    expression: '6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O',
+    summary: 'Autotrophic synthesis of glucose using light energy and chlorophyll.',
+    details: 'Occurs in chloroplasts in three steps: light absorption, splitting of water into H₂/O₂, and reduction of CO₂ to carbohydrates.',
+  },
+  {
+    id: 'lib-bio-2',
+    subject: 'biology',
+    chapter: 'Life Processes',
+    kind: 'Notes',
+    title: 'Human Double Circulation',
+    summary: 'Blood passes through the heart twice in one complete cycle.',
+    details: 'Pulmonary circuit pumps deoxygenated blood from right ventricle to lungs and returns oxygenated blood to left atrium. Systemic circuit pumps oxygenated blood from left ventricle to the entire body.',
+  },
+  {
+    id: 'lib-bio-3',
+    subject: 'biology',
+    chapter: 'Life Processes',
+    kind: 'Definition',
+    title: 'Nephron',
+    summary: 'Structural and functional filtration unit inside each kidney.',
+    details: 'Filters nitrogenous wastes (urea, uric acid) from blood while selectively reabsorbing glucose, amino acids, salts, and required water.',
+  },
+  {
+    id: 'lib-bio-4',
+    subject: 'biology',
+    chapter: 'Control and Coordination',
+    kind: 'Definition',
+    title: 'Reflex Arc',
+    summary: 'Rapid neural pathway bypassing conscious brain thinking.',
+    details: 'Pathway order: Stimulus → Receptor → Sensory Neuron → Relay Neuron (Spinal Cord) → Motor Neuron → Effector Muscle.',
+  },
+  {
+    id: 'lib-bio-5',
+    subject: 'biology',
+    chapter: 'How Do Organisms Reproduce?',
+    kind: 'Notes',
+    title: 'Post-Fertilization Changes in Plants',
+    summary: 'Transition from flower parts to fruit and seeds.',
+    details: 'Ovule develops into seed containing the embryo; ovary ripens into fruit; petals, sepals, and stamens generally wither away.',
+  },
+  {
+    id: 'lib-bio-6',
+    subject: 'biology',
+    chapter: 'Heredity',
+    kind: 'Law',
+    title: 'Mendel’s Monohybrid Cross Ratios',
+    expression: 'Phenotype 3 : 1  |  Genotype 1 : 2 : 1',
+    summary: 'F₂ generation outcome from crossing two Tt pea plants.',
+    details: 'Dominant allele (T) masks recessive allele (t). Dwarfness appears only in homozygous recessive tt plants.',
+  },
+  {
+    id: 'lib-bio-7',
+    subject: 'biology',
+    chapter: 'Our Environment',
+    kind: 'Law',
+    title: 'Lindeman’s 10% Energy Law',
+    expression: 'E(next) = 0.10 × E(previous)',
+    summary: 'Only 10% of stored energy reaches the next trophic level.',
+    details: 'Nearly 90% of energy is lost as heat or spent on respiration and movement, limiting most food chains to 3–4 trophic levels.',
+  },
+
+  // Chemistry
+  {
+    id: 'lib-chem-1',
+    subject: 'chemistry',
+    chapter: 'Chemical Reactions and Equations',
+    kind: 'Equation',
+    title: 'Thermal Decomposition of Limestone',
+    expression: 'CaCO₃(s) →[Heat] CaO(s) + CO₂(g)↑',
+    summary: 'Quicklime (CaO) is produced by strongly heating calcium carbonate.',
+    details: 'CO₂ evolved turns lime water (Ca(OH)₂) milky by forming insoluble CaCO₃.',
+  },
+  {
+    id: 'lib-chem-2',
+    subject: 'chemistry',
+    chapter: 'Chemical Reactions and Equations',
+    kind: 'Equation',
+    title: 'Displacement of Copper by Iron',
+    expression: 'Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s)',
+    summary: 'Blue copper sulphate fades to pale green iron(II) sulphate.',
+    details: 'Iron is higher than copper in the reactivity series and deposits reddish-brown copper on the nail.',
+  },
+  {
+    id: 'lib-chem-3',
+    subject: 'chemistry',
+    chapter: 'Chemical Reactions and Equations',
+    kind: 'Equation',
+    title: 'Double Displacement Precipitation',
+    expression: 'BaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s)↓ + 2NaCl(aq)',
+    summary: 'Forms an insoluble white precipitate of barium sulphate.',
+    details: 'Mutual exchange of Ba²⁺, Na⁺, Cl⁻, and SO₄²⁻ ions occurs instantaneously in aqueous solution.',
+  },
+  {
+    id: 'lib-chem-4',
+    subject: 'chemistry',
+    chapter: 'Acids, Bases and Salts',
+    kind: 'Equation',
+    title: 'Neutralization Reaction',
+    expression: 'HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)',
+    summary: 'Acid + Base yields Salt + Water (exothermic).',
+    details: 'pH approaches 7.0 at equivalence; universal indicator turns green.',
+  },
+  {
+    id: 'lib-chem-5',
+    subject: 'chemistry',
+    chapter: 'Acids, Bases and Salts',
+    kind: 'Notes',
+    title: 'Important Salts & Formulas',
+    expression: 'Bleaching Powder: CaOCl₂ | Baking Soda: NaHCO₃ | POP: CaSO₄·½H₂O',
+    summary: 'Key commercial salts prepared from sodium chloride or gypsum.',
+    details: 'Washing soda is Na₂CO₃·10H₂O. Plaster of Paris sets into hard gypsum when mixed with water.',
+  },
+  {
+    id: 'lib-chem-6',
+    subject: 'chemistry',
+    chapter: 'Metals and Non-metals',
+    kind: 'Notes',
+    title: 'Reactivity Series (Descending)',
+    expression: 'K > Na > Ca > Mg > Al > Zn > Fe > Pb > (H) > Cu > Hg > Ag > Au',
+    summary: 'Ranks metals by their tendency to lose electrons and react.',
+    details: 'Metals above hydrogen liberate H₂ gas with dilute acids; copper, silver, and gold do not.',
+  },
+  {
+    id: 'lib-chem-7',
+    subject: 'chemistry',
+    chapter: 'Carbon and Its Compounds',
+    kind: 'Equation',
+    title: 'Esterification Reaction',
+    expression: 'CH₃COOH + C₂H₅OH ⇌[Conc. H₂SO₄] CH₃COOC₂H₅ + H₂O',
+    summary: 'Synthesizes sweet-smelling ethyl ethanoate ester.',
+    details: 'Concentrated H₂SO₄ serves as both catalyst and dehydrating agent.',
+  },
+
+  // Physics
+  {
+    id: 'lib-phy-1',
+    subject: 'physics',
+    chapter: 'Light: Reflection and Refraction',
+    kind: 'Formula',
+    title: 'Spherical Mirror Formula',
+    expression: '1/f = 1/v + 1/u',
+    summary: 'Relates focal length (f), image distance (v), and object distance (u).',
+    details: 'Use Cartesian sign convention: distances measured opposite to incident light (left) are negative.',
+  },
+  {
+    id: 'lib-phy-2',
+    subject: 'physics',
+    chapter: 'Light: Reflection and Refraction',
+    kind: 'Formula',
+    title: 'Spherical Lens Formula',
+    expression: '1/f = 1/v − 1/u',
+    summary: 'Standard equation for thin convex and concave lenses.',
+    details: 'Convex lens has positive f; concave lens has negative f.',
+  },
+  {
+    id: 'lib-phy-3',
+    subject: 'physics',
+    chapter: 'Light: Reflection and Refraction',
+    kind: 'Formula',
+    title: 'Snell’s Law & Refractive Index',
+    expression: 'n = c / v   |   sin i / sin r = constant',
+    summary: 'Describes bending of light passing between transparent media.',
+    details: 'Speed of light in vacuum c ≈ 3 × 10⁸ m/s.',
+  },
+  {
+    id: 'lib-phy-4',
+    subject: 'physics',
+    chapter: 'Human Eye and Colourful World',
+    kind: 'Formula',
+    title: 'Power of a Lens',
+    expression: 'P = 1 / f (metres)',
+    summary: 'Measured in dioptres (D). Negative for concave, positive for convex.',
+    details: 'Corrects myopia (−D concave) and hypermetropia (+D convex).',
+  },
+  {
+    id: 'lib-phy-5',
+    subject: 'physics',
+    chapter: 'Electricity',
+    kind: 'Formula',
+    title: 'Ohm’s Law',
+    expression: 'V = I × R',
+    summary: 'Potential difference is directly proportional to current at constant temperature.',
+    details: 'Units: V in volts (V), I in amperes (A), R in ohms (Ω).',
+  },
+  {
+    id: 'lib-phy-6',
+    subject: 'physics',
+    chapter: 'Electricity',
+    kind: 'Formula',
+    title: 'Series & Parallel Resistance',
+    expression: 'Rs = R₁ + R₂   |   1/Rp = 1/R₁ + 1/R₂',
+    summary: 'Equivalent resistance for resistor combinations.',
+    details: 'Parallel branches share equal voltage and reduce total resistance below the smallest branch.',
+  },
+  {
+    id: 'lib-phy-7',
+    subject: 'physics',
+    chapter: 'Electricity',
+    kind: 'Formula',
+    title: 'Electric Power & Joule’s Heating',
+    expression: 'P = V·I = I²R = V²/R   |   H = I²Rt',
+    summary: 'Rate of electrical energy transfer and heat generated in resistors.',
+    details: 'Commercial energy unit: 1 kWh = 3.6 × 10⁶ joules.',
+  },
+  {
+    id: 'lib-phy-8',
+    subject: 'physics',
+    chapter: 'Magnetic Effects of Electric Current',
+    kind: 'Law',
+    title: 'Right-Hand Thumb Rule & Solenoid',
+    expression: 'B (solenoid) ∝ n × I',
+    summary: 'Predicts circular magnetic field direction around current-carrying wires.',
+    details: 'Inside a solenoid, magnetic field lines are parallel, straight, and uniform.',
+  },
+];
+
+export interface PeriodicElement {
+  number: number;
+  symbol: string;
+  name: string;
+  mass: string;
+  category: 'Metal' | 'Non-metal' | 'Metalloid' | 'Noble gas';
+  valency: string;
+}
+
+export const PERIODIC_ELEMENTS: PeriodicElement[] = [
+  { number: 1, symbol: 'H', name: 'Hydrogen', mass: '1.008', category: 'Non-metal', valency: '1' },
+  { number: 2, symbol: 'He', name: 'Helium', mass: '4.003', category: 'Noble gas', valency: '0' },
+  { number: 3, symbol: 'Li', name: 'Lithium', mass: '6.94', category: 'Metal', valency: '1' },
+  { number: 4, symbol: 'Be', name: 'Beryllium', mass: '9.01', category: 'Metal', valency: '2' },
+  { number: 5, symbol: 'B', name: 'Boron', mass: '10.81', category: 'Metalloid', valency: '3' },
+  { number: 6, symbol: 'C', name: 'Carbon', mass: '12.01', category: 'Non-metal', valency: '4' },
+  { number: 7, symbol: 'N', name: 'Nitrogen', mass: '14.01', category: 'Non-metal', valency: '3' },
+  { number: 8, symbol: 'O', name: 'Oxygen', mass: '16.00', category: 'Non-metal', valency: '2' },
+  { number: 9, symbol: 'F', name: 'Fluorine', mass: '19.00', category: 'Non-metal', valency: '1' },
+  { number: 10, symbol: 'Ne', name: 'Neon', mass: '20.18', category: 'Noble gas', valency: '0' },
+  { number: 11, symbol: 'Na', name: 'Sodium', mass: '22.99', category: 'Metal', valency: '1' },
+  { number: 12, symbol: 'Mg', name: 'Magnesium', mass: '24.31', category: 'Metal', valency: '2' },
+  { number: 13, symbol: 'Al', name: 'Aluminium', mass: '26.98', category: 'Metal', valency: '3' },
+  { number: 14, symbol: 'Si', name: 'Silicon', mass: '28.09', category: 'Metalloid', valency: '4' },
+  { number: 15, symbol: 'P', name: 'Phosphorus', mass: '30.97', category: 'Non-metal', valency: '3, 5' },
+  { number: 16, symbol: 'S', name: 'Sulphur', mass: '32.06', category: 'Non-metal', valency: '2' },
+  { number: 17, symbol: 'Cl', name: 'Chlorine', mass: '35.45', category: 'Non-metal', valency: '1' },
+  { number: 18, symbol: 'Ar', name: 'Argon', mass: '39.95', category: 'Noble gas', valency: '0' },
+  { number: 19, symbol: 'K', name: 'Potassium', mass: '39.10', category: 'Metal', valency: '1' },
+  { number: 20, symbol: 'Ca', name: 'Calcium', mass: '40.08', category: 'Metal', valency: '2' },
+  { number: 26, symbol: 'Fe', name: 'Iron', mass: '55.85', category: 'Metal', valency: '2, 3' },
+  { number: 29, symbol: 'Cu', name: 'Copper', mass: '63.55', category: 'Metal', valency: '1, 2' },
+  { number: 30, symbol: 'Zn', name: 'Zinc', mass: '65.38', category: 'Metal', valency: '2' },
+  { number: 35, symbol: 'Br', name: 'Bromine', mass: '79.90', category: 'Non-metal', valency: '1' },
+  { number: 47, symbol: 'Ag', name: 'Silver', mass: '107.87', category: 'Metal', valency: '1' },
+  { number: 53, symbol: 'I', name: 'Iodine', mass: '126.90', category: 'Non-metal', valency: '1' },
+  { number: 79, symbol: 'Au', name: 'Gold', mass: '196.97', category: 'Metal', valency: '1, 3' },
+  { number: 80, symbol: 'Hg', name: 'Mercury', mass: '200.59', category: 'Metal', valency: '1, 2' },
+  { number: 82, symbol: 'Pb', name: 'Lead', mass: '207.2', category: 'Metal', valency: '2, 4' },
+];
